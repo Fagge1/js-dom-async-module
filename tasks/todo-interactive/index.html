@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To Do List</title>
+  <style>
+   
+    ul li {
+      color: gray;
+      cursor: pointer;
+      font-size: 1.2em;
+      margin: 8px 0;
+    }
+
+    
+    ul li.fagge {
+      color: green;
+      text-decoration: line-through;
+    }
+
+    
+    .asifagge {
+      display: none;
+      margin-left: 10px;
+    }
+
+   
+    ul li.fagge .asifagge {
+      display: inline;
+      color: green;
+    }
+
+    
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    h1:first-of-type {
+      color: darkblue;
+    }
+
+    h1:last-of-type {
+      color: rgb(54, 3, 23);
+      font-size: 3em;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Interactive To Do List</h1>
+  <h1>Courses to Cover</h1>
+  
+  <ul>
+    <li onclick="toggleTask(this)">to complete HTML & CSS<span class="asifagge">✔</span></li>
+    <li onclick="toggleTask(this)">to complete Javascript<span class="asifagge">✔</span></li>
+    <li onclick="toggleTask(this)">to start python<span class="asifagge">✔</span></li>
+    <li onclick="toggleTask(this)">to start django<span class="asifagge">✔</span></li>
+    <li onclick="toggleTask(this)">to start C++<span class="asifagge">✔</span></li>
+    <li onclick="toggleTask(this)">to start C<span class="asifagge">✔</span></li>
+  </ul>
+
+  <script>
+    function toggleTask(item) {
+      item.classList.toggle('fagge');
+    }
+  </script>
+</body>
+</html>
